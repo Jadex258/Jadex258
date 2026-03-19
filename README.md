@@ -1,6 +1,6 @@
-# Hi, I'm Jadex258 👋
+# Hi, I'm Jadex258
 
-> Flutter developer passionate about creating beautiful mobile experiences
+> Flutter Dev/Student eager to learn more about app development.
 
 ![GitHub followers](https://img.shields.io/github/followers/Jadex258?style=for-the-badge&logo=Github&labelColor=black)
 ![Static Badge](https://img.shields.io/badge/flutter-%2342A5F5?style=for-the-badge&logo=flutter&logoColor=%2342A5F5&labelColor=black)
@@ -8,18 +8,18 @@
 ![Static Badge](https://img.shields.io/badge/Dart-%230175C2?style=for-the-badge&logo=dart&logoColor=%230175C2&labelColor=black)
 ![Static Badge](https://img.shields.io/badge/Firebase-%23FFCA28?style=for-the-badge&logo=firebase&logoColor=%23FFCA28&labelColor=black)
 
-## 👨‍💻 About Me
+## About Me
 
-- 🌱 I'm learning Flutter Framework together with Dart.
+- I'm learning Flutter Framework together with Dart.
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Jadex258&theme=dark" alt="GitHub Streak" />
 </div>
 
 
-## 🛠️ Skills
+## Skills
 
 ### Languages
 ![Dart](https://img.shields.io/badge/Dart-%230175C2.svg?style=flat-square&logo=dart&logoColor=white)
