@@ -1,48 +1,25 @@
-# Hi, I'm Jadex258
+![Jadex258 monogram: a JX mark beside three stacked review bars](assets/banner.svg)
 
-> Flutter Dev/Student eager to learn more about app development.
+# Jadex258
 
-![GitHub followers](https://img.shields.io/github/followers/Jadex258?style=for-the-badge&logo=Github&labelColor=black)
-![Static Badge](https://img.shields.io/badge/flutter-%2342A5F5?style=for-the-badge&logo=flutter&logoColor=%2342A5F5&labelColor=black)
-![Static Badge](https://img.shields.io/badge/Android-%233DDC84%20?style=for-the-badge&logo=Android&logoColor=%233DDC84%20&labelColor=black)
-![Static Badge](https://img.shields.io/badge/Dart-%230175C2?style=for-the-badge&logo=dart&logoColor=%230175C2&labelColor=black)
-![Static Badge](https://img.shields.io/badge/Firebase-%23FFCA28?style=for-the-badge&logo=firebase&logoColor=%23FFCA28&labelColor=black)
+I build Android apps with Flutter and Dart, plus tools for developers.
 
-## About Me
+## [picker_recovery](https://github.com/Jadex258/picker_recovery)
 
-- I'm learning Flutter Framework together with Dart.
+[![pub package](https://img.shields.io/pub/v/picker_recovery.svg)](https://pub.dev/packages/picker_recovery)
 
-## GitHub Stats
+Android can stop your app while the camera or gallery is open. I built picker_recovery to help Flutter apps recover the image after a restart. The app asks the user to confirm where it belongs before attaching it.
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Jadex258&theme=dark" alt="GitHub Streak" />
-</div>
-
-
-## Skills
-
-### Languages
-![Dart](https://img.shields.io/badge/Dart-%230175C2.svg?style=flat-square&logo=dart&logoColor=white)
-![C](https://img.shields.io/badge/C-%23A8B9CC.svg?style=flat-square&logo=c&logoColor=black)
-![Python](https://img.shields.io/badge/Python-%233776AB.svg?style=flat-square&logo=python&logoColor=white)
-
-### Frameworks & Libraries
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=flat-square&logo=flutter&logoColor=white)
-
-### Tools & Technologies
-![Firebase](https://img.shields.io/badge/Firebase-%23FFCA28.svg?style=flat-square&logo=firebase&logoColor=black)
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=flat-square&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-%23007ACC.svg?style=flat-square&logo=visual-studio-code&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-%233DDC84.svg?style=flat-square&logo=android-studio&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-%234479A1.svg?style=flat-square&logo=mysql&logoColor=white)
-
-## 📫 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jade-micha-cayangho-7795b12b6/)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/denqtiee)
+The host app supplies that confirmation screen. The package does not match images automatically or guarantee delivery. [pub.dev](https://pub.dev/packages/picker_recovery) · [Example](https://github.com/Jadex258/picker_recovery/tree/main/example)
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Jadex258&style=flat-square&color=blue" alt="Profile views" />
-</p>
+## Also building
+
+**[Issuelore](https://issuelore.vercel.app)** - See linked pull requests and earlier attempts before you start work on a GitHub issue. [Source](https://github.com/Jadex258/issuelore)
+
+**[Briefroost](https://briefroost.vercel.app)** - Organize briefs, handoffs and review decisions in your browser.
+
+## Toolbox
+
+`Flutter` `Dart` `Android` `Firebase` `Git` `C` `Python` `MySQL`
