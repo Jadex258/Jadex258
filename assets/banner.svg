@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">Jadex258 monogram</title>
+  <desc id="desc">An ivory banner with a carbon JX tile, a vermilion edge, three review bars and stacked panels.</desc>
+  <rect width="1200" height="280" fill="#F8F8F5" />
+  <rect x="0" y="0" width="8" height="280" fill="#FA4926" />
+  <rect x="64" y="76" width="128" height="128" rx="28" fill="#151515" />
+  <g fill="none" stroke="#F8F8F5" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M134 106 V156 a15 15 0 0 1 -30 0 V144" />
+    <path d="M150 108 L184 172" />
+    <path d="M184 108 L150 172" />
+  </g>
+  <line x1="228" y1="92" x2="228" y2="188" stroke="#D6D6D0" stroke-width="2" />
+  <g>
+    <rect x="260" y="104" width="300" height="14" rx="7" fill="#FA4926" />
+    <rect x="260" y="136" width="220" height="14" rx="7" fill="#229457" />
+    <rect x="260" y="168" width="160" height="14" rx="7" fill="#151515" />
+  </g>
+  <g fill="none" stroke-width="3">
+    <rect x="980" y="84" width="140" height="112" rx="16" stroke="#D6D6D0" />
+    <rect x="1008" y="104" width="140" height="112" rx="16" stroke="#B9B9B3" />
+  </g>
+</svg>
